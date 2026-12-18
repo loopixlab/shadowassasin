@@ -3,15 +3,6 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-9HE7H99WKC"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-9HE7H99WKC');
-</script>
 <title>Stealth Assassin - Maze & Vision</title>
 <style>
   * { margin: 0; padding: 0; box-sizing: border-box; user-select: none; -webkit-user-select: none; }
@@ -45,6 +36,8 @@
     padding: 8px 12px; border-radius: 8px; display: none; white-space: pre-wrap;
     pointer-events: none;
   }
+  #overlay .privacy-link { color:#9fb0c7; font-size:12px; text-decoration:underline; margin-top:14px; padding:6px; touch-action:manipulation; }
+  #overlay .privacy-link:focus-visible { outline:2px solid #38bdf8; }
 </style>
 </head>
 <body>
@@ -64,6 +57,7 @@
     暗いエリア（壁の裏）を活かして潜入しよう。
   </p>
   <button id="startBtn" type="button">START</button>
+  <a class="privacy-link" href="privacy.html" target="_blank" rel="noopener noreferrer">プライバシーポリシー</a>
 </div>
 
 <div id="errBox"></div>
@@ -430,6 +424,7 @@
         <h1>DETECTED / K.O.</h1>
         <p>スコア: <strong>${score}</strong>（WAVE ${wave}）<br>ベスト: ${bestScore}</p>
         <button id="retryBtn" type="button">RETRY</button>
+        <a class="privacy-link" href="privacy.html" target="_blank" rel="noopener noreferrer">プライバシーポリシー</a>
       `;
       overlayEl.style.display = 'flex';
       overlayEl.style.pointerEvents = 'auto';
